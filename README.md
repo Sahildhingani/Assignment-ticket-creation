@@ -144,4 +144,4 @@ Import `postman/HelioDesk_API.postman_collection.json` for a ready-made collecti
 
 ## Live deployment
 
-Add your deployment URL here after hosting (e.g. Render/Railway for API, Vercel/Netlify for frontend). Remember to set `MONGODB_URI`, `JWT_SECRET`, and `CLIENT_URL` in the host environment, and point `VITE_API_URL` at the deployed API.
+Add your deployment URL here after hosting (e.g. Render/Railway for API, Vercel/Netlify for frontend). Remember to set `MONGODB_URI`, `JWT_SECRET`, and `CLIENT_URL` in the host environment, and point `API_URL` at the deployed API.
